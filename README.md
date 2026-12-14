@@ -1,6 +1,6 @@
 # Volumetric Colocalization
 
-[**Fiji guide**](docs/FIJI.md) - Measure how much of one object lies inside another. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation)
+[**Fiji guide**](docs/FIJI.md) - Measure how much of one object lies inside another. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation) | [Numerical results and CSV](docs/Analysis.md)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21933257.svg)](https://doi.org/10.5281/zenodo.21933257)
 

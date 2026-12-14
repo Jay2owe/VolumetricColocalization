@@ -2,7 +2,7 @@
 
 Measure how much of one object lies inside another.
 
-[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation)
+[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation) | [Numerical results and CSV](Analysis.md)
 
 ## Install
 
@@ -34,7 +34,20 @@ In the saved Volumetric Colocalization folder, open Objects for source rows, par
 
 Put a 2 by 2 square inside a 4 by 4 square on the same slice. A inside B occupies 4/4 or 100%. B inside A occupies 4/16 or 25%.
 
+### Example output
+
+The target moves two pixels across each eight-pixel width. Six of eight columns overlap, giving 75% coverage. All four objects pass the default 30% cutoff, so the passing percentage is 100%.
+
+| Direction | Object Count | Mean Overlap % | Threshold % | Colocalized % |
+| --- | --- | --- | --- | --- |
+| Source -> Target | 4 | 75 | 30 | 100 |
+| Target -> Source | 4 | 75 | 30 | 100 |
+
+[Reproduce this table with the practice script](Analysis.md#worked-example).
+
 ## Automation
+
+[Run a self-contained Groovy example and export measurements](Analysis.md).
 
 Open **Plugins > New > Macro** in Fiji. Replace Labels A and Labels B with the open window titles. The two source thresholds are independent. Paste the command and choose **Run**.
 
